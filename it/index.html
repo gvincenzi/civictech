@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Civic Tech indipendente · Giuseppe Vincenzi</title>
+  <meta name="description" content="Quattro strumenti open source per la partecipazione civica, la trasparenza di bilancio e il monitoraggio elettorale 2027 in Italia e Francia. Progetti indipendenti e non ufficiali.">
+  <link rel="canonical" href="https://gvincenzi.github.io/civictech/it/">
+  <link rel="alternate" hreflang="fr" href="https://gvincenzi.github.io/civictech/fr/">
+  <link rel="alternate" hreflang="it" href="https://gvincenzi.github.io/civictech/it/">
+  <link rel="alternate" hreflang="x-default" href="https://gvincenzi.github.io/civictech/fr/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Civic Tech indipendente · CitizenRoom, Élysée 2027, Bercy Pour Tous, Palazzo Chigi 2027">
+  <meta property="og:description" content="Quattro strumenti open source e senza tracciamento tra Italia e Francia.">
+  <meta property="og:url" content="https://gvincenzi.github.io/civictech/it/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back-home" href="https://gvincenzi.github.io/it/">← Giuseppe Vincenzi</a>
+      <nav class="lang" aria-label="Lingua">
+        <a href="../fr/" hreflang="fr">FR</a>
+        <a href="./" aria-current="page">IT</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="wrap">
+    <p class="kicker">Open Source · Italia &amp; Francia · 2027</p>
+    <h1>Informatica civica indipendente</h1>
+    <p class="lead">
+      Un ecosistema di quattro strumenti aperti per favorire la comunicazione diretta tra cittadini,
+      seguire le scadenze elettorali del 2027 ed esplorare i dati pubblici.
+    </p>
+    <p class="disclaimer" role="note">
+      <strong>Progetti indipendenti e non ufficiali.</strong> Queste piattaforme non sono affiliate né approvate
+      dalla Presidenza del Consiglio italiana, dall'Eliseo, dal Ministero dell'Economia francese (Bercy) o dall'Unione europea.
+    </p>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="h-progetti">
+      <h2 id="h-progetti">I quattro progetti</h2>
+      <div class="grid">
+
+        <!-- CitizenRoom -->
+        <article class="card">
+          <div class="browser-bar" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="browser-url">citizenroom.altervista.org</span>
+          </div>
+          <div class="preview">
+            <img src="../img/citizenroom.png" alt="Anteprima di CitizenRoom" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="country">
+                <svg class="flag" viewBox="0 0 30 20" aria-hidden="true">
+                  <rect width="30" height="20" fill="#003399"/>
+                  <g fill="#ffcc00">
+                    <circle cx="15" cy="3.8" r="1"/><circle cx="18.1" cy="4.6" r="1"/>
+                    <circle cx="20.4" cy="6.9" r="1"/><circle cx="21.2" cy="10" r="1"/>
+                    <circle cx="20.4" cy="13.1" r="1"/><circle cx="18.1" cy="15.4" r="1"/>
+                    <circle cx="15" cy="16.2" r="1"/><circle cx="11.9" cy="15.4" r="1"/>
+                    <circle cx="9.6" cy="13.1" r="1"/><circle cx="8.8" cy="10" r="1"/>
+                    <circle cx="9.6" cy="6.9" r="1"/><circle cx="11.9" cy="4.6" r="1"/>
+                  </g>
+                </svg>
+                Europa · IT / FR / EN
+              </span>
+              <span class="tech">PHP · Jitsi</span>
+            </div>
+            <h3>CitizenRoom</h3>
+            <p>
+              Stanze di audioconferenza libere, senza account né app, pensate per la sostenibilità.
+              Include lavagna collaborativa e stanze a tema generate da open data (parlamenti e comuni).
+            </p>
+            <div class="actions">
+              <a class="btn" href="https://citizenroom.altervista.org/">Apri la demo</a>
+              <a class="btn ghost" href="https://github.com/gvincenzi/CitizenRoom">Codice sorgente</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Élysée 2027 -->
+        <article class="card">
+          <div class="browser-bar" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="browser-url">gvincenzi.github.io/elysee-2027</span>
+          </div>
+          <div class="preview">
+            <img src="../img/elysee-2027.png" alt="Anteprima di Élysée 2027" loading="lazy">
+            <a class="reuse-badge" href="https://www.data.gouv.fr/reuses/elysee-2027">
+              ✓ Riutilizzo registrato su data.gouv.fr ↗
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="country">
+                <svg class="flag" viewBox="0 0 3 2" aria-hidden="true">
+                  <rect width="1" height="2" fill="#0055a4"/>
+                  <rect x="1" width="1" height="2" fill="#ffffff"/>
+                  <rect x="2" width="1" height="2" fill="#ef4135"/>
+                </svg>
+                Francia
+              </span>
+              <span class="tech">PWA · Static JS · Open Data</span>
+            </div>
+            <h3>Élysée 2027</h3>
+            <p>
+              Dashboard 100% statica per seguire le presidenziali francesi del 2027:
+              media dei sondaggi, ballottaggi, focus candidati, firme dei sindaci (API data.gouv.fr) e agenda .ics.
+            </p>
+            <div class="actions">
+              <a class="btn" href="https://gvincenzi.github.io/elysee-2027/">Apri lo strumento</a>
+              <a class="btn ghost" href="https://github.com/gvincenzi/elysee-2027">Codice sorgente</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bercy Pour Tous -->
+        <article class="card">
+          <div class="browser-bar" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="browser-url">gvincenzi.github.io/bercy-pour-tous</span>
+          </div>
+          <div class="preview">
+            <img src="../img/bercy-pour-tous.png" alt="Anteprima di Bercy Pour Tous" loading="lazy">
+            <a class="reuse-badge" href="https://www.data.gouv.fr/reuses/bercy-pour-tous">
+              ✓ Riutilizzo registrato su data.gouv.fr ↗
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="country">
+                <svg class="flag" viewBox="0 0 3 2" aria-hidden="true">
+                  <rect width="1" height="2" fill="#0055a4"/>
+                  <rect x="1" width="1" height="2" fill="#ffffff"/>
+                  <rect x="2" width="1" height="2" fill="#ef4135"/>
+                </svg>
+                Francia
+              </span>
+              <span class="tech">PWA · Static JS · Open Data</span>
+            </div>
+            <h3>Bercy Pour Tous</h3>
+            <p>
+              Dashboard 100% statica sulle finanze pubbliche francesi (API Bercy ed Eurostat):
+              4 perimetri, regola dei 1.000 €, specchio entrate/spese e query API consultabili in diretta.
+            </p>
+            <div class="actions">
+              <a class="btn" href="https://gvincenzi.github.io/bercy-pour-tous/">Apri lo strumento</a>
+              <a class="btn ghost" href="https://github.com/gvincenzi/bercy-pour-tous">Codice sorgente</a>
+              
+            </div>
+          </div>
+        </article>
+
+        <!-- Palazzo Chigi 2027 -->
+        <article class="card">
+          <div class="browser-bar" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="browser-url">gvincenzi.github.io/palazzo-chigi-2027</span>
+          </div>
+          <div class="preview">
+            <img src="../img/palazzo-chigi-2027.png" alt="Anteprima di Palazzo Chigi 2027" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="country">
+                <svg class="flag" viewBox="0 0 3 2" aria-hidden="true">
+                  <rect width="1" height="2" fill="#009246"/>
+                  <rect x="1" width="1" height="2" fill="#ffffff"/>
+                  <rect x="2" width="1" height="2" fill="#ce2b37"/>
+                </svg>
+                Italia
+              </span>
+              <span class="tech">PWA · Static JS · Open Data</span>
+            </div>
+            <h3>Palazzo Chigi 2027</h3>
+            <p>
+              Osservatorio elettorale verso le politiche italiane del 2027: barometro dei sondaggi,
+              simulatore seggi (Legge 180/2026) e alleanze per Camera e Senato, edicola e agenda .ics.
+            </p>
+            <div class="actions">
+              <a class="btn" href="https://gvincenzi.github.io/palazzo-chigi-2027/">Apri lo strumento</a>
+              <a class="btn ghost" href="https://github.com/gvincenzi/palazzo-chigi-2027">Codice sorgente</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="h-principi" style="margin-top: 2.5rem;">
+      <h2 id="h-principi">Principi comuni</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Codice aperto</h3>
+          <p>Tutti i repository sono pubblici su GitHub (licenza MIT per gli osservatori), verificabili e replicabili senza infrastrutture pesanti.</p>
+        </div>
+        <div class="info-box">
+          <h3>Dati aperti e neutralità</h3>
+          <p>I numeri arrivano esclusivamente da registri pubblici e API aperte (AGCOM, data.gouv.fr, parlamenti e comuni).</p>
+        </div>
+        <div class="info-box">
+          <h3>Zero tracciamento</h3>
+          <p>Le web app statiche lavorano lato browser (localStorage) senza cookie pubblicitari né profilazione degli utenti.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>Progetto indipendente di <a href="https://gvincenzi.github.io/it/">Giuseppe Vincenzi</a></span>
+    <span>
+      <a href="https://github.com/gvincenzi">GitHub</a> ·
+      <a href="https://www.data.gouv.fr/users/giuseppe-vincenzi">Profilo data.gouv.fr</a> ·
+      Nessun cookie né tracciamento
+    </span>
+  </footer>
+</body>
+</html>
